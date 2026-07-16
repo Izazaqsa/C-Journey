@@ -1,0 +1,3 @@
+onesitter_room = 10 
+twositter_room = 20
+master_room = 20

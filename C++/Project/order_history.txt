@@ -1,0 +1,11 @@
+name 
+contact info
+gender
+room 1
+
+
+name 2
+....
+
+ios::app
+ios::trunc
